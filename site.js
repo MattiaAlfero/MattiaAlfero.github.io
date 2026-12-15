@@ -1,7 +1,7 @@
 // Shared behaviour for every page.
 
-// Mobile menu: the burger button opens and closes the navigation.
 document.addEventListener('click', function (e) {
+  // Mobile menu: the burger button opens and closes the navigation.
   var burger = e.target.closest('.burger');
   if (burger) {
     var menu = document.getElementById('menu');
@@ -10,10 +10,11 @@ document.addEventListener('click', function (e) {
     return;
   }
 
-  // Abstract toggles: any <button data-abstract> opens the .abstract box in its entry.
-  var btn = e.target.closest('[data-abstract]');
+  // Toggles inside a paper: <button data-show="abstract"> opens the .abstract box,
+  // <button data-show="talks"> opens the .talks box of the same entry.
+  var btn = e.target.closest('[data-show]');
   if (btn) {
-    var box = btn.closest('.entry, .card').querySelector('.abstract');
+    var box = btn.closest('.entry, .card').querySelector('.' + btn.dataset.show);
     var shown = box.classList.toggle('open');
     btn.setAttribute('aria-expanded', shown);
   }

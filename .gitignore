@@ -4,3 +4,12 @@ desktop.ini
 .claude/
 *.swp
 *~
+
+# Original, uncropped photo (the site uses files/photo.jpg)
+files/FotoPrimoPiano.jpeg
+
+# Outdoors page: not published yet (kept locally, add back to the menu when ready)
+outdoors.html
+
+# CV LaTeX source and build files: kept locally only (the site publishes files/CV.pdf)
+files/CV_tex/

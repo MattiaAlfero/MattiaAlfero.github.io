@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Research · Mattia Alfero</title>
-<meta name="description" content="Publications and working papers by Mattia Alfero.">
+<meta name="description" content="Working papers, publications and talks by Mattia Alfero: Bayesian estimation of macro models, oil price forecasting, currency portfolios.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <link rel="stylesheet" href="style.css">
 <script src="site.js" defer></script>
@@ -27,8 +27,8 @@
 <div class="page-head">
   <div class="container">
     <div class="eyebrow">Research</div>
-    <h1>Papers</h1>
-    <p>Bayesian methods for time series, with applications to macroeconomics and finance.</p>
+    <h1>Papers &amp; talks</h1>
+    <p>Bayesian and simulation-based econometrics, forecasting, and macro-finance.</p>
   </div>
 </div>
 
@@ -39,6 +39,9 @@
     Status labels: <span class="status">Working paper</span>
                    <span class="status rr">R&amp;R</span>
                    <span class="status pub">Published</span>
+    Buttons in the links row open the boxes below it:
+      <button data-show="abstract" ...>  opens  <div class="abstract">
+      <button data-show="talks" ...>     opens  <div class="talks">
   -->
 
   <section class="section">
@@ -50,28 +53,39 @@
         <article class="entry">
           <div class="year">2026</div>
           <div>
-            <h3>Paper Title Goes Here <span class="status">Job market paper</span></h3>
-            <p class="with">Solo-authored</p>
+            <h3>Investment Mandates and the Value of Distribution Timing in Currency Portfolios Choice</h3>
+            <p class="venue">CEIS Research Paper No. 628</p>
+            <p class="with">with Stefano Grassi and Francesco Violante</p>
             <div class="links">
-              <button data-abstract aria-expanded="false">Abstract <i class="fa-solid fa-chevron-down"></i></button>
-              <a href="files/jmp.pdf"><i class="fa-regular fa-file-pdf"></i>PDF</a>
-              <a href="https://arxiv.org/"><i class="fa-solid fa-scroll"></i>arXiv</a>
-              <a href="https://github.com/MattiaAlfero"><i class="fa-brands fa-github"></i>Code</a>
+              <button data-show="abstract" aria-expanded="false">Abstract <i class="fa-solid fa-chevron-down"></i></button>
+              <a href="https://ceistorvergata.it/public/files/Research_Papers/WP628.pdf"><i class="fa-regular fa-file-pdf"></i>PDF</a>
+              <button data-show="talks" aria-expanded="false">Presentations <i class="fa-solid fa-chevron-down"></i></button>
             </div>
-            <div class="abstract">Abstract text goes here: the question, the method and the main result.</div>
-          </div>
-        </article>
-
-        <article class="entry">
-          <div class="year">2025</div>
-          <div>
-            <h3>Second Working Paper Title <span class="status rr">R&amp;R</span></h3>
-            <p class="with">with Coauthor One</p>
-            <div class="links">
-              <button data-abstract aria-expanded="false">Abstract <i class="fa-solid fa-chevron-down"></i></button>
-              <a href="files/wp2.pdf"><i class="fa-regular fa-file-pdf"></i>PDF</a>
+            <div class="abstract">The economic value of richer return forecasts depends on investors' ability to translate
+              distributional information into portfolio decisions. We examine this relationship in currency
+              markets, where observable interest-rate differentials discipline currency expected excess returns
+              under the maintained no-predictability restriction for exchange-rate changes. We combine a
+              multivariate model with time-varying volatility, skewness, and kurtosis (and associated co-moments)
+              with Bayesian online Sequential Monte Carlo estimation, incorporating parameter uncertainty directly
+              into dynamic portfolio choice. In an out-of-sample exercise spanning the period 2006–2025, we
+              consider a US investor allocating across nine major currencies. We compare mean-variance allocations
+              with rules that additionally incorporate skewness and kurtosis under four mandates governing gross
+              exposure, net directional exposure, and short selling. The economic value of distributional
+              information depends critically on the investment mandate through which it can be implemented. The
+              largest and most statistically robust gains arise when investors can adjust total exposure, while
+              smaller and more heterogeneous gains remain under more restrictive mandates. The benchmark-relative
+              results remain economically meaningful after proportional transaction costs, although their
+              magnitude depends on the investment constraints and trading intensity.</div>
+            <div class="talks">
+              <ul>
+                <li><span class="yr">2026</span><a href="https://economia.uniroma2.it/phd/ef/cal/2671/annual-phd-forum-2026">Annual PhD Forum</a>, University of Rome Tor Vergata</li>
+                <li><span class="yr">2026</span>2nd CAM-Risk Conference, University of Pavia</li>
+                <li><span class="yr">2025</span><a href="https://www.cmstatistics.org/CFECMStatistics2025/">CFE-CMStatistics</a>, London <span class="by">· presented by a coauthor</span></li>
+                <li><span class="yr">2025</span>Annual Conference of the IAAE, University of Turin</li>
+                <li><span class="yr">2025</span>Italian Congress of Econometrics and Empirical Economics (ICEEE), University of Palermo</li>
+                <li><span class="yr">2024</span><a href="https://www.cmstatistics.org/CFECMStatistics2024/">CFE-CMStatistics</a> <span class="by">· presented by a coauthor</span></li>
+              </ul>
             </div>
-            <div class="abstract">Abstract text goes here.</div>
           </div>
         </article>
 
@@ -82,22 +96,85 @@
   <section class="section">
     <div class="container">
       <div class="eyebrow">02</div>
-      <h2>Publications</h2>
+      <h2>Work in progress</h2>
       <div class="entries">
 
         <article class="entry">
-          <div class="year">2026</div>
+          <div class="year">WIP</div>
           <div>
-            <h3>Published Paper Title</h3>
-            <p class="venue">Journal of Econometrics</p>
-            <p class="with">with Coauthor Two and Coauthor Three</p>
+            <h3>Cutting the Chain: Adaptive Mixtures for Macromodel Estimation</h3>
+            <p class="with">with Stefano Grassi, Marco Lorusso and Francesco Ravazzolo</p>
             <div class="links">
-              <button data-abstract aria-expanded="false">Abstract <i class="fa-solid fa-chevron-down"></i></button>
-              <a href="https://doi.org/"><i class="fa-solid fa-link"></i>Journal</a>
-              <a href="files/paper1.pdf"><i class="fa-regular fa-file-pdf"></i>PDF</a>
-              <a href="https://github.com/MattiaAlfero"><i class="fa-brands fa-github"></i>Replication</a>
+              <button data-show="abstract" aria-expanded="false">Abstract <i class="fa-solid fa-chevron-down"></i></button>
+              <button data-show="talks" aria-expanded="false">Presentations <i class="fa-solid fa-chevron-down"></i></button>
             </div>
-            <div class="abstract">Abstract text goes here.</div>
+            <div class="abstract">We develop an adaptive importance sampling method for the Bayesian estimation and comparison
+              of structural macroeconomic models with computationally demanding likelihoods. The method constructs
+              a mixture of Student-<i>t</i> densities by adaptively tempering the importance weights during
+              proposal estimation, thereby mitigating weight degeneracy. Independent draws from the resulting
+              mixture provide estimates of posterior moments and marginal likelihoods, together with measures of
+              numerical precision. The fitted mixture can be reused across related specifications and conditioned
+              on parameter restrictions in closed form, reducing the computational cost of model comparison.
+              Simulation experiments and an application to the Smets–Wouters model illustrate the finite-sample
+              performance of the proposed method. In a two-asset New Keynesian model with heterogeneous
+              households, U.S. data favor a lower elasticity of intertemporal substitution and a higher liquidity
+              premium than the baseline calibration. The preferred specification implies a substantially smaller
+              contraction in output following a monetary policy tightening.</div>
+            <div class="talks">
+              <ul>
+                <li><span class="yr">2026</span>33rd Symposium of the Society for Nonlinear Dynamics &amp; Econometrics, Católica-Lisbon School of Business and Economics</li>
+                <li><span class="yr">2026</span>4th International Conference on Economic Statistics, University of Bari</li>
+                <li><span class="yr">2026</span>20th International Joint Conference CFE-CMStatistics, HTW Berlin <span class="by">· presented by a coauthor</span></li>
+                <li><span class="yr">2026</span><a href="https://esobe2026.github.io/">ESOBE 2026</a> <span class="by">· presented by a coauthor</span></li>
+                <li><span class="yr">2025</span>Annual Conference of the IAAE, University of Turin <span class="by">· presented by a coauthor</span></li>
+                <li><span class="yr">2025</span>Italian Congress of Econometrics and Empirical Economics (ICEEE), University of Palermo <span class="by">· presented by a coauthor</span></li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="year">WIP</div>
+          <div>
+            <h3>Bridging Time Scales in Oil Price Forecasting</h3>
+            <p class="with">with Christiane Baumeister, Stefano Grassi and Francesco Ravazzolo</p>
+            <div class="links">
+              <button data-show="abstract" aria-expanded="false">Abstract <i class="fa-solid fa-chevron-down"></i></button>
+              <button data-show="talks" aria-expanded="false">Presentations <i class="fa-solid fa-chevron-down"></i></button>
+            </div>
+            <div class="abstract">The oil price forecasting literature targets the monthly average price, but forecasters
+              observe daily prices. We derive the optimal forecast of the monthly average under a random walk: its
+              density is centred on the end-of-month price, with a variance smaller than that of the end-of-month
+              change. The two usual practices fall short. Forecasting from the monthly average puts the centre in
+              the wrong place, and forecasting the end-of-month price gives a density that is too wide. The design
+              matters for every model, not only for the random walk. In the real WTI price since 1986, every model
+              we consider improves under the optimal (aligned) design, in both point and density forecasts: at the
+              one-month horizon the MSPE falls by 30 to 42% and the log score rises by 0.20 to 0.31. Once the
+              design is right, oil futures improve the point forecast at long horizons and an oil market VAR
+              improves the density. Tilting the VAR to the futures combines the two.</div>
+            <div class="talks">
+              <ul>
+                <li><span class="yr">2026</span>20th International Joint Conference CFE-CMStatistics, HTW Berlin</li>
+                <li><span class="yr">2026</span>Second Junior Milan Time Series Workshop, University of Milan Bicocca</li>
+                <li><span class="yr">2025</span><a href="https://www.bi.no/en/about-bi/events/2025/september/bi-luiss-bolzano---phd-workshop/">BI–LUISS–Bolzano PhD Workshop</a>, BI Norwegian Business School, Oslo</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="year">WIP</div>
+          <div>
+            <h3>Particle Filter with Mixture Proposal for Nonlinear and Non-Gaussian Macromodels</h3>
+            <p class="with">with Luisa Corrado, Stefano Grassi and Aldo Paolillo</p>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="year">WIP</div>
+          <div>
+            <h3>Household Heterogeneity, the Small Open Economy and the Natural Rate of Interest</h3>
+            <p class="with">with Rodolfo G. Campos and Peter Paz</p>
           </div>
         </article>
 
@@ -108,14 +185,88 @@
   <section class="section">
     <div class="container">
       <div class="eyebrow">03</div>
-      <h2>Work in progress</h2>
+      <h2>Publications</h2>
+      <div class="entries">
+
+        <article class="entry">
+          <div class="year">2022</div>
+          <div>
+            <h3>Enabling Synthetic Data Adoption in Regulated Domains <span class="status pub">Published</span></h3>
+            <p class="venue">2022 IEEE 9th International Conference on Data Science and Advanced Analytics (DSAA)</p>
+            <p class="with">with Giorgio Visani, Giacomo Graffi, Enrico Bagli, Davide Capuzzo and Federico Chesani</p>
+            <div class="links">
+              <button data-show="abstract" aria-expanded="false">Abstract <i class="fa-solid fa-chevron-down"></i></button>
+              <a href="https://ieeexplore.ieee.org/document/10032356"><i class="fa-solid fa-link"></i>IEEE</a>
+              <a href="https://arxiv.org/abs/2204.06297"><i class="fa-solid fa-scroll"></i>arXiv</a>
+              <a href="https://arxiv.org/pdf/2204.06297"><i class="fa-regular fa-file-pdf"></i>PDF</a>
+            </div>
+            <div class="abstract">The switch from a Model-Centric to a Data-Centric mindset is putting emphasis on data and
+              its quality rather than algorithms, bringing forward new challenges. In particular, the sensitive
+              nature of the information in highly regulated scenarios needs to be accounted for. Specific
+              approaches to address the privacy issue have been developed, as Privacy Enhancing Technologies.
+              However, they frequently cause loss of information, putting forward a crucial trade-off among data
+              quality and privacy. A clever way to bypass such a conundrum relies on Synthetic Data: data obtained
+              from a generative process, learning the real data properties. Both Academia and Industry realized
+              the importance of evaluating synthetic data quality: without all-round reliable metrics, the
+              innovative data generation task has no proper objective function to maximize. Despite that, the
+              topic remains under-explored. For this reason, we systematically catalog the important traits of
+              synthetic data quality and privacy, and devise a specific methodology to test them. The result is
+              DAISYnt (aDoption of Artificial Intelligence SYnthesis): a comprehensive suite of advanced tests,
+              which sets a de facto standard for synthetic data evaluation. As a practical use-case, a variety of
+              generative algorithms have been trained on real-world Credit Bureau Data. The best model has been
+              assessed, using DAISYnt on the different synthetic replicas. Further potential uses, among others,
+              entail auditing and fine-tuning of generative models or ensuring high quality of a given synthetic
+              dataset. From a prescriptive viewpoint, eventually, DAISYnt may pave the way to synthetic data
+              adoption in highly regulated domains, ranging from Finance to Healthcare, through Insurance and
+              Education.</div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="eyebrow">04</div>
+      <h2>Talks</h2>
+      <p class="sub">Presentations I gave myself.</p>
       <div class="entries">
         <article class="entry">
-          <div class="year">ongoing</div>
-          <div>
-            <h3>Project Title</h3>
-            <p class="with">with Coauthor Four</p>
-          </div>
+          <div class="year">2026</div>
+          <ul class="plain">
+            <li>20th International Joint Conference CFE-CMStatistics, HTW Berlin</li>
+            <li>33rd Symposium of the Society for Nonlinear Dynamics &amp; Econometrics, Católica-Lisbon School of Business and Economics</li>
+            <li>4th International Conference on Economic Statistics, University of Bari</li>
+            <li>2nd CAM-Risk Conference, University of Pavia</li>
+            <li>Second Junior Milan Time Series Workshop, University of Milan Bicocca</li>
+            <li>Annual PhD Forum, University of Rome Tor Vergata</li>
+          </ul>
+        </article>
+        <article class="entry">
+          <div class="year">2025</div>
+          <ul class="plain">
+            <li>Annual Conference of the International Association for Applied Econometrics (IAAE), University of Turin</li>
+            <li>Italian Congress of Econometrics and Empirical Economics (ICEEE), University of Palermo</li>
+            <li>BI–LUISS–Bolzano PhD Workshop, BI Norwegian Business School, Oslo</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="eyebrow">05</div>
+      <h2>Service</h2>
+      <div class="entries">
+        <article class="entry">
+          <div class="year">Referee</div>
+          <p class="plain-p">Annals of Applied Statistics · International Journal of Forecasting · Spatial Economic Analysis</p>
+        </article>
+        <article class="entry">
+          <div class="year">2025</div>
+          <p class="plain-p">Co-organizer, Tor Vergata PhD Conference in Economics</p>
         </article>
       </div>
     </div>
@@ -127,9 +278,11 @@
   <div class="container">
     <span>© <span data-year>2026</span> Mattia Alfero · University of Rome Tor Vergata</span>
     <span class="social">
-      <a href="mailto:you@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="mailto:mattia.alfero@students.uniroma2.eu" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="https://scholar.google.com/citations?user=rL-rahQAAAAJ" aria-label="Google Scholar"><i class="fa-brands fa-google-scholar"></i></a>
+      <a href="https://orcid.org/0009-0001-2732-9637" aria-label="ORCID"><i class="fa-brands fa-orcid"></i></a>
       <a href="https://github.com/MattiaAlfero" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-      <a href="https://scholar.google.com/" aria-label="Google Scholar"><i class="fa-brands fa-google-scholar"></i></a>
+      <a href="https://www.linkedin.com/in/mattia-alfero-755062197/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
     </span>
   </div>
 </footer>
