@@ -3,61 +3,125 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mattia Alfero</title>
-<meta name="description" content="Mattia Alfero — Economist, econometrics.">
+<title>Mattia Alfero · Econometrics</title>
+<meta name="description" content="Mattia Alfero, PhD candidate in economics at the University of Rome Tor Vergata. Bayesian econometrics, macroeconomics and finance.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
 </head>
 <body>
-<div class="wrap">
 
-  <header class="topbar">
-    <button class="navtoggle" aria-label="Open menu" onclick="document.getElementById('side').classList.toggle('open')"><span></span><span></span><span></span></button>
-    <a class="brand" href="index.html"><span class="sq"></span>Mattia Alfero</a>
-  </header>
-
-  <div class="layout">
-
-    <aside class="sidebar" id="side" onmouseleave="this.classList.remove('open')">
-      <a class="brand" href="index.html"><span class="sq"></span>Mattia<br>Alfero</a>
-      <nav class="side">
-        <a href="index.html" class="cur">Home</a>
-        <a href="publications.html">Publications</a>
-        <a href="working-papers.html">Working Papers</a>
-        <a href="software.html">Software</a>
-        <a href="teaching.html">Teaching</a>
-        <a href="bio.html">Bio</a>
-      </nav>
-    </aside>
-
-    <main class="content measure">
-      <h2>Home</h2>
-
-      <p class="bio">
-        I am a PhD Candidate at the <a href="https://economia.uniroma2.it/phd/ef">[University of Rome Tor Vergata]</a>.
-        My research focuses on econometrics, in particular bayesian estimation methods. I like solving 
-        and investigating problems in economics and finance.
-      </p>
-
-      <div class="icons">
-        <a href="files/CV.pdf" title="CV"><i class="fa-solid fa-file-lines"></i><span>CV</span></a>
-        <a href="mailto:you@example.com" title="Email"><i class="fa-solid fa-envelope"></i><span>Email</span></a>
-        <a href="https://scholar.google.com/" title="Google Scholar"><i class="fa-brands fa-google-scholar"></i><span>Scholar</span></a>
-        <a href="https://github.com/" title="GitHub"><i class="fa-brands fa-github"></i><span>GitHub</span></a>
-        <a href="https://orcid.org/" title="ORCID"><i class="fa-brands fa-orcid"></i><span>ORCID</span></a>
-        <a href="https://www.linkedin.com/" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i><span>LinkedIn</span></a>
-      </div>
-
-      <h2>News</h2>
-      <ul class="news">
-        <li><span class="date">Oct 2026</span><span>New working paper: <a href="working-papers.html"><em>Paper Title</em></a>.</span></li>
-        <li><span class="date">Jun 2026</span><span><a href="publications.html"><em>Another Paper</em></a> accepted at the <em>Journal of Econometrics</em>.</span></li>
-      </ul>
-
-      <footer>© Mattia Alfero</footer>
-    </main>
-
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="index.html"><span class="mono">MA</span>Mattia Alfero</a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    <nav class="menu" id="menu">
+      <a href="research.html">Research</a>
+      <a href="code.html">Code</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="files/CV.pdf" class="cv">CV</a>
+    </nav>
   </div>
-</div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <!-- Photo: put your picture in files/ and replace the next line with
+         <img class="avatar" src="files/photo.jpg" alt="Mattia Alfero"> -->
+    <div class="avatar initials" aria-hidden="true">MA</div>
+
+    <div>
+      <h1>Mattia Alfero</h1>
+      <p class="role"><strong>PhD Candidate in Economics</strong> ·
+        <a href="https://economia.uniroma2.it/phd/ef">University of Rome Tor Vergata</a></p>
+      <p class="tagline">Bayesian econometrics · time series · macro-finance</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:you@example.com"><i class="fa-solid fa-envelope"></i>Email</a>
+        <a class="btn" href="https://scholar.google.com/"><i class="fa-brands fa-google-scholar"></i>Scholar</a>
+        <a class="btn" href="https://github.com/MattiaAlfero"><i class="fa-brands fa-github"></i>GitHub</a>
+        <a class="btn" href="https://orcid.org/"><i class="fa-brands fa-orcid"></i>ORCID</a>
+        <a class="btn" href="https://www.linkedin.com/"><i class="fa-brands fa-linkedin-in"></i>LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main>
+
+  <section class="section">
+    <div class="container">
+      <div class="eyebrow">01 · About</div>
+      <h2>About me</h2>
+      <div class="about-grid">
+        <div class="prose">
+          <p>I am a PhD candidate in Economics at the University of Rome Tor Vergata.
+            I work in econometrics, mostly on Bayesian estimation methods, and I like
+            solving and investigating problems in economics and finance.</p>
+          <p>I enjoy the computational side of research: writing samplers, simulating models
+            and building tools that make empirical work faster and reproducible.</p>
+        </div>
+        <dl class="glance">
+          <dt>Fields</dt>
+          <dd><ul class="tags"><li>Econometrics</li><li>Macroeconomics</li><li>Finance</li></ul></dd>
+          <dt>Methods</dt>
+          <dd><ul class="tags"><li>Bayesian inference</li><li>MCMC</li><li>Time series</li></ul></dd>
+          <dt>Tools</dt>
+          <dd><ul class="tags"><li>Python</li><li>R</li><li>MATLAB</li><li>Julia</li></ul></dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="eyebrow">02 · Research</div>
+      <h2>Selected research</h2>
+      <div class="cards">
+        <article class="card">
+          <div><span class="status">Working paper</span></div>
+          <h3>Paper Title Goes Here</h3>
+          <p>One sentence on the question and the main finding.</p>
+          <div class="foot links">
+            <a href="files/paper1.pdf"><i class="fa-regular fa-file-pdf"></i>PDF</a>
+            <a href="research.html">More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="card">
+          <div><span class="status pub">Published</span></div>
+          <h3>Another Paper Title</h3>
+          <p><em>Journal of Econometrics</em>, 2026. One sentence on the contribution.</p>
+          <div class="foot links">
+            <a href="https://doi.org/"><i class="fa-solid fa-link"></i>Journal</a>
+            <a href="research.html">More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="eyebrow">03 · Updates</div>
+      <h2>Latest</h2>
+      <ol class="timeline">
+        <li><time>Oct 2026</time>New working paper: <a href="research.html"><em>Paper Title</em></a>.</li>
+        <li><time>Jun 2026</time>Presented at a conference, City.</li>
+      </ol>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>© <span data-year>2026</span> Mattia Alfero · University of Rome Tor Vergata</span>
+    <span class="social">
+      <a href="mailto:you@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="https://github.com/MattiaAlfero" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://scholar.google.com/" aria-label="Google Scholar"><i class="fa-brands fa-google-scholar"></i></a>
+    </span>
+  </div>
+</footer>
+
 </body>
 </html>

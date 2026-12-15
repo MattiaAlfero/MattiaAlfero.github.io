@@ -3,56 +3,81 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Teaching — Mattia Alfero</title>
+<title>Teaching · Mattia Alfero</title>
 <meta name="description" content="Teaching by Mattia Alfero.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
 </head>
 <body>
-<div class="wrap">
 
-  <header class="topbar">
-    <button class="navtoggle" aria-label="Open menu" onclick="document.getElementById('side').classList.toggle('open')"><span></span><span></span><span></span></button>
-    <a class="brand" href="index.html"><span class="sq"></span>Mattia Alfero</a>
-  </header>
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="index.html"><span class="mono">MA</span>Mattia Alfero</a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    <nav class="menu" id="menu">
+      <a href="research.html">Research</a>
+      <a href="code.html">Code</a>
+      <a href="teaching.html" class="active">Teaching</a>
+      <a href="files/CV.pdf" class="cv">CV</a>
+    </nav>
+  </div>
+</header>
 
-  <div class="layout">
-
-    <aside class="sidebar" id="side" onmouseleave="this.classList.remove('open')">
-      <a class="brand" href="index.html"><span class="sq"></span>Mattia<br>Alfero</a>
-      <nav class="side">
-        <a href="index.html">Home</a>
-        <a href="publications.html">Publications</a>
-        <a href="working-papers.html">Working Papers</a>
-        <a href="software.html">Software</a>
-        <a href="teaching.html" class="cur">Teaching</a>
-        <a href="bio.html">Bio</a>
-      </nav>
-    </aside>
-
-    <main class="content measure">
-      <h2>Teaching</h2>
-
-      <div class="paper">
-        <div class="t">Econometrics (Teaching Assistant)</div>
-        <div class="outlet"><em>University of Rome Tor Vergata</em>, MSc, 2025–2026</div>
-        <p class="lead">Exercise sessions on linear regression, IV and panel data methods.</p>
-        <div class="links">
-          <a href="files/econometrics-ps1.pdf">Problem set 1</a>
-          <a href="https://github.com/">Code (R / Python)</a>
-        </div>
-      </div>
-
-      <div class="paper">
-        <div class="t">Course Name</div>
-        <div class="outlet"><em>Institution</em>, Year</div>
-        <p class="lead">Short description.</p>
-      </div>
-
-      <footer>© Mattia Alfero</footer>
-    </main>
-
+<div class="page-head">
+  <div class="container">
+    <div class="eyebrow">Teaching</div>
+    <h1>Courses &amp; materials</h1>
+    <p>Courses I have taught or assisted, with problem sets and code.</p>
   </div>
 </div>
+
+<main>
+
+  <!-- HOW TO ADD A COURSE: copy one <article class="entry"> ... </article> block. -->
+
+  <section class="section">
+    <div class="container">
+      <div class="entries">
+
+        <article class="entry">
+          <div class="year">2025–26</div>
+          <div>
+            <h3>Econometrics <span class="status">Teaching assistant</span></h3>
+            <p class="venue">MSc in Economics, University of Rome Tor Vergata</p>
+            <p class="with">Exercise sessions on linear regression, IV and panel data methods.</p>
+            <div class="links">
+              <a href="files/econometrics-ps1.pdf"><i class="fa-regular fa-file-pdf"></i>Problem set 1</a>
+              <a href="https://github.com/MattiaAlfero"><i class="fa-brands fa-github"></i>Code (R / Python)</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="year">2024–25</div>
+          <div>
+            <h3>Course Name</h3>
+            <p class="venue">Programme, Institution</p>
+            <p class="with">Short description.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>© <span data-year>2026</span> Mattia Alfero · University of Rome Tor Vergata</span>
+    <span class="social">
+      <a href="mailto:you@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="https://github.com/MattiaAlfero" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://scholar.google.com/" aria-label="Google Scholar"><i class="fa-brands fa-google-scholar"></i></a>
+    </span>
+  </div>
+</footer>
+
 </body>
 </html>

@@ -1,111 +1,196 @@
-@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,400&family=JetBrains+Mono:wght@400;500&display=swap');
 
-/* ===== colour palette: change --accent to re-theme the whole site ===== */
+/* =========================================================
+   Colours: change these to re-theme the whole site
+   ========================================================= */
 :root{
-  --ink:#1c2533;          /* main text */
-  --muted:#5b6573;        /* secondary text (authors, dates) */
-  --line:#e3e7ee;         /* thin rules */
-  --accent:#3b6aa0;       /* links, headings bar, current menu item */
-  --accent-soft:#eef3fa;  /* bubble background */
-  --accent-bd:#d4e0f2;    /* bubble border */
-  --accent-hover:#e1ebf8;
+  --navy:#0b2545;        /* footer, headings */
+  --blue:#1e5aa8;        /* links, buttons, accents */
+  --blue-dark:#164784;   /* hover */
+  --sky:#e9f1fb;         /* soft blue fills */
+  --sky-bd:#cfdff3;      /* soft blue borders */
+  --ink:#1a2333;         /* body text */
+  --muted:#5d6a7e;       /* secondary text */
+  --line:#e3e8ef;        /* hairlines */
   --bg:#ffffff;
+  --bg-alt:#f5f8fc;      /* hero / alternate bands */
+
+  --serif:"Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans:Inter, "Helvetica Neue", Arial, sans-serif;
+  --mono:"JetBrains Mono", Consolas, monospace;
+  --max:1080px;
 }
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0; color:var(--ink); background:var(--bg);
-  font:16px/1.6 "Fira Sans","Helvetica Neue",Arial,sans-serif; overflow-x:hidden}
-a{color:var(--accent); text-decoration:none}
-a:hover{text-decoration:underline}
-.wrap{max-width:1280px; margin:0 auto; padding:42px 28px 80px}
+body{margin:0; color:var(--ink); background:var(--bg); font:16px/1.65 var(--sans);
+  -webkit-font-smoothing:antialiased}
+a{color:var(--blue); text-decoration:none}
+a:hover{color:var(--blue-dark); text-decoration:underline; text-underline-offset:3px}
+img{max-width:100%}
+.container{max-width:var(--max); margin:0 auto; padding:0 28px}
 
-/* ===== two-column layout: sticky sidebar + content ===== */
-.layout{display:flex; gap:60px; align-items:flex-start}
-.sidebar{flex:0 0 200px; position:sticky; top:32px}
-.content{flex:1 1 auto; min-width:0; max-width:960px}
-.content.measure{max-width:780px}   /* prose pages (home, bio) */
+/* =========================================================
+   Top navigation
+   ========================================================= */
+.site-header{position:sticky; top:0; z-index:50; background:rgba(255,255,255,.9);
+  backdrop-filter:blur(8px); border-bottom:1px solid var(--line)}
+.site-header .container{display:flex; align-items:center; justify-content:space-between; height:64px}
 
-.brand{display:flex; align-items:center; gap:9px; font-size:18px; font-weight:700;
-  color:var(--ink); line-height:1.25; margin-bottom:18px}
-.brand:hover{text-decoration:none}
-.sq{width:14px; height:14px; border-radius:3px; background:var(--accent); flex:0 0 auto}
+.logo{display:flex; align-items:center; gap:10px; color:var(--navy);
+  font:700 18px/1 var(--serif); letter-spacing:.1px}
+.logo:hover{text-decoration:none; color:var(--navy)}
+.logo .mono{display:grid; place-items:center; width:34px; height:34px; border-radius:50%;
+  background:var(--blue); color:#fff; font:500 13px/1 var(--mono); letter-spacing:.5px}
 
-nav.side{display:flex; flex-direction:column; gap:2px}
-nav.side a{color:var(--ink); font-size:15.5px; padding:5px 12px; border-radius:7px;
-  border:1px solid transparent; line-height:1.3}
-nav.side a:hover{background:var(--accent-soft); color:var(--accent); text-decoration:none}
-nav.side a.cur{background:var(--accent-soft); border-color:var(--accent-bd);
-  color:var(--accent); font-weight:600}
+.menu{display:flex; align-items:center; gap:4px}
+.menu a{color:var(--ink); font-size:15px; font-weight:500; padding:8px 13px; border-radius:8px}
+.menu a:hover{background:var(--sky); color:var(--blue); text-decoration:none}
+.menu a.active{color:var(--blue); box-shadow:inset 0 -2px 0 var(--blue); border-radius:0}
+.menu a.cv{margin-left:8px; border:1.5px solid var(--blue); color:var(--blue); padding:6px 14px}
+.menu a.cv:hover{background:var(--blue); color:#fff}
 
-/* ===== section headings with a vertical accent bar ===== */
-h2{font-size:22px; font-weight:700; letter-spacing:-.2px; margin:34px 0 16px;
-  display:flex; align-items:center; gap:11px}
-h2::before{content:""; width:5px; height:21px; background:var(--accent); border-radius:3px; flex:0 0 auto}
-.content > h2:first-child{margin-top:0}
+.burger{display:none; background:none; border:0; padding:8px; cursor:pointer; color:var(--navy); font-size:20px}
 
-/* ===== home ===== */
-.bio{font-size:16.5px; margin:0 0 14px}
-.bio a{font-weight:500}
+/* =========================================================
+   Hero (home page)
+   ========================================================= */
+.hero{position:relative; overflow:hidden; background:var(--bg-alt); border-bottom:1px solid var(--line);
+  background-image:
+    linear-gradient(rgba(30,90,168,.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30,90,168,.05) 1px, transparent 1px);
+  background-size:32px 32px}
+.hero::after{content:""; position:absolute; right:-40px; bottom:0; width:560px; height:210px;
+  background:url(assets/hero-plot.svg) no-repeat right bottom / contain; opacity:.85; pointer-events:none}
+.hero .container{position:relative; z-index:1; display:grid; grid-template-columns:172px 1fr;
+  gap:40px; align-items:center; padding-top:72px; padding-bottom:84px}
 
-.icons{display:flex; flex-wrap:wrap; gap:10px 18px; margin:14px 0 22px; font-size:20px}
-.icons a{display:inline-flex; align-items:center; gap:7px; color:var(--muted); line-height:1}
-.icons a span{font-size:14.5px; font-weight:500}
-.icons a:hover{color:var(--accent); text-decoration:none}
+.avatar{width:172px; height:172px; border-radius:50%; object-fit:cover; border:5px solid #fff;
+  box-shadow:0 10px 30px rgba(11,37,69,.16)}
+.avatar.initials{display:grid; place-items:center; color:#fff; font:600 52px/1 var(--serif);
+  background:linear-gradient(140deg, #2b6cc4, var(--navy))}
 
-ul.news{list-style:none; padding:0; margin:8px 0 0}
-ul.news li{display:flex; gap:12px; margin:8px 0}
-ul.news .date{flex:0 0 84px; color:var(--accent); font-weight:600; font-size:14.5px; padding-top:1px}
+.hero h1{margin:0; font:700 46px/1.1 var(--serif); color:var(--navy); letter-spacing:-.5px}
+.hero .role{margin:10px 0 0; font-size:17.5px; color:var(--ink)}
+.hero .role strong{font-weight:600}
+.hero .tagline{margin:6px 0 22px; font:400 14px/1.5 var(--mono); color:var(--blue)}
 
-/* ===== paper entries (publications, working papers, ...) ===== */
-.paper{padding:15px 0; border-bottom:1px dashed #cdd3dd}
-.paper:last-of-type{border-bottom:none}
-.paper .t{font-weight:600; font-size:17px; line-height:1.42}
-.paper .outlet{font-size:15px; margin:3px 0 1px; font-weight:500}
-.paper .outlet em{font-style:normal; font-weight:700; color:var(--accent)}
-.paper .auth{color:var(--muted); font-size:15px; margin:1px 0 8px}
-.paper .lead{font-size:16px; margin:2px 0 8px}
+.actions{display:flex; flex-wrap:wrap; gap:10px}
+.btn{display:inline-flex; align-items:center; gap:8px; padding:9px 16px; border-radius:999px;
+  font-size:14.5px; font-weight:500; border:1px solid var(--sky-bd); background:#fff; color:var(--ink)}
+.btn:hover{border-color:var(--blue); color:var(--blue); text-decoration:none}
+.btn.primary{background:var(--blue); border-color:var(--blue); color:#fff}
+.btn.primary:hover{background:var(--blue-dark); color:#fff}
+.btn i{font-size:15px}
 
-.links{font-size:13.7px; line-height:2.1; margin-top:6px}
-.links a, .links button{display:inline-block; margin:0 6px 4px 0; padding:3px 11px;
-  background:var(--accent-soft); border:1px solid var(--accent-bd); border-radius:7px;
-  color:var(--accent); font:inherit; cursor:pointer}
-.links a:hover, .links button:hover{background:var(--accent-hover); text-decoration:none}
+/* Smaller banner for inner pages */
+.page-head{background:var(--bg-alt); border-bottom:1px solid var(--line)}
+.page-head .container{padding-top:48px; padding-bottom:40px}
+.page-head h1{margin:6px 0 6px; font:700 38px/1.15 var(--serif); color:var(--navy)}
+.page-head p{margin:0; color:var(--muted); max-width:640px}
 
-.badge{display:inline-block; font-size:12px; font-weight:600; color:#8a4b00; background:#fff3e2;
-  border:1px solid #ffd9a8; border-radius:6px; padding:0 7px; margin-left:6px; vertical-align:1px}
+/* =========================================================
+   Sections
+   ========================================================= */
+.section{padding:60px 0 8px}
+.section:last-of-type{padding-bottom:72px}
+.eyebrow{font:500 12.5px/1 var(--mono); letter-spacing:1.4px; text-transform:uppercase; color:var(--blue)}
+.section h2{margin:8px 0 24px; font:700 29px/1.2 var(--serif); color:var(--navy)}
+.section h2 + .sub{margin:-14px 0 24px; color:var(--muted)}
+.prose{font-size:17px; max-width:700px}
+.prose p{margin:0 0 14px}
 
-/* abstract / TL;DR box toggled by a button */
-.abstract{display:none; margin:9px 0 2px; padding:10px 14px; max-width:760px;
-  background:var(--accent-soft); border:1px solid var(--accent-bd); border-radius:9px;
-  font-size:14.7px; line-height:1.55; color:#2a3e5e}
+/* About + "at a glance" side card */
+.about-grid{display:grid; grid-template-columns:1fr 300px; gap:48px; align-items:start}
+.glance{border:1px solid var(--line); border-radius:14px; padding:20px 22px; background:#fff}
+.glance dt{font:500 11.5px/1 var(--mono); letter-spacing:1.2px; text-transform:uppercase; color:var(--muted); margin-top:16px}
+.glance dt:first-child{margin-top:0}
+.glance dd{margin:7px 0 0}
+
+.tags{display:flex; flex-wrap:wrap; gap:7px; margin:0; padding:0; list-style:none}
+.tags li{font-size:13.5px; padding:3px 11px; border-radius:999px; background:var(--sky);
+  color:var(--blue-dark); border:1px solid var(--sky-bd)}
+
+/* =========================================================
+   Cards (selected research on home, code page)
+   ========================================================= */
+.cards{display:grid; grid-template-columns:repeat(2, 1fr); gap:20px}
+.card{position:relative; display:flex; flex-direction:column; border:1px solid var(--line); border-radius:14px;
+  padding:22px 24px; background:#fff; transition:border-color .2s, box-shadow .2s, transform .2s}
+.card:hover{border-color:var(--sky-bd); box-shadow:0 12px 28px rgba(11,37,69,.08); transform:translateY(-2px)}
+.card h3{margin:10px 0 6px; font:600 19px/1.35 var(--serif); color:var(--navy)}
+.card p{margin:0 0 14px; color:var(--muted); font-size:15px}
+.card .foot{margin-top:auto}
+
+.status{display:inline-block; font:500 11.5px/1 var(--mono); letter-spacing:.8px; text-transform:uppercase;
+  padding:5px 9px; border-radius:6px; background:var(--sky); color:var(--blue-dark)}
+.status.pub{background:#e6f4ec; color:#1d6b3f}
+.status.rr{background:#fff3e0; color:#93560a}
+
+/* Small text links with icons: PDF · Code · Abstract */
+.links{display:flex; flex-wrap:wrap; gap:4px 18px; font-size:14.5px; font-weight:500}
+.links a, .links button{display:inline-flex; align-items:center; gap:6px; color:var(--blue);
+  background:none; border:0; padding:0; font:inherit; cursor:pointer}
+.links a:hover, .links button:hover{color:var(--blue-dark); text-decoration:underline; text-underline-offset:3px}
+.links i{font-size:13px}
+.links button .fa-chevron-down{transition:transform .2s; font-size:11px}
+.links button[aria-expanded="true"] .fa-chevron-down{transform:rotate(180deg)}
+
+/* =========================================================
+   Entry list with a year column (research, teaching)
+   ========================================================= */
+.entries{border-top:1px solid var(--line)}
+.entry{display:grid; grid-template-columns:96px 1fr; gap:24px; padding:22px 0; border-bottom:1px solid var(--line)}
+.entry .year{font:500 14px/1.9 var(--mono); color:var(--blue)}
+.entry h3{margin:0 0 4px; font:600 19px/1.4 var(--serif); color:var(--navy)}
+.entry h3 .status{margin-left:8px; vertical-align:3px}
+.entry .venue{margin:0; font-style:italic; font-family:var(--serif); font-size:16.5px}
+.entry .with{margin:2px 0 10px; color:var(--muted); font-size:15px}
+
+.abstract{display:none; margin:12px 0 2px; padding:14px 18px; max-width:760px;
+  border-left:3px solid var(--blue); background:var(--bg-alt); border-radius:0 10px 10px 0;
+  font-size:15px; line-height:1.6}
 .abstract.open{display:block}
 
-/* ===== bio ===== */
-.bio-photo{float:right; width:200px; margin:4px 0 14px 24px; border-radius:12px;
-  box-shadow:0 8px 26px rgba(35,74,134,.18)}
+/* =========================================================
+   Latest updates (timeline)
+   ========================================================= */
+.timeline{list-style:none; margin:0; padding:0 0 0 22px; border-left:2px solid var(--sky-bd); max-width:760px}
+.timeline li{position:relative; padding:0 0 18px}
+.timeline li::before{content:""; position:absolute; left:-29px; top:7px; width:12px; height:12px;
+  border-radius:50%; background:#fff; border:3px solid var(--blue)}
+.timeline time{display:block; font:500 12.5px/1.4 var(--mono); color:var(--blue); letter-spacing:.5px}
 
-footer{margin-top:46px; padding-top:16px; border-top:1px solid var(--line);
-  color:var(--muted); font-size:13.5px; text-align:center}
+/* =========================================================
+   Footer
+   ========================================================= */
+.site-footer{background:var(--navy); color:#c9d6ea; font-size:14px; margin-top:24px}
+.site-footer .container{display:flex; flex-wrap:wrap; justify-content:space-between; gap:16px; padding-top:30px; padding-bottom:30px}
+.site-footer a{color:#fff}
+.site-footer .social{display:flex; gap:18px; font-size:17px}
 
-/* ===== mobile: sidebar becomes a slide-in drawer behind a top bar ===== */
-.topbar{display:none}
-.navtoggle{display:inline-flex; flex-direction:column; gap:4px; background:none; border:none;
-  padding:8px 6px; cursor:pointer; border-radius:7px}
-.navtoggle span{width:21px; height:2.4px; background:var(--ink); border-radius:2px}
-.navtoggle:hover{background:var(--accent-soft)}
+/* =========================================================
+   Mobile
+   ========================================================= */
+@media (max-width:820px){
+  .burger{display:block}
+  .menu{display:none; position:absolute; top:64px; left:0; right:0; flex-direction:column; align-items:stretch;
+    gap:0; padding:10px 20px 18px; background:#fff; border-bottom:1px solid var(--line);
+    box-shadow:0 14px 24px rgba(11,37,69,.08)}
+  .menu.open{display:flex}
+  .menu a{padding:11px 6px; border-radius:0}
+  .menu a.active{box-shadow:none; font-weight:600}
+  .menu a.cv{margin:8px 0 0; text-align:center; border-radius:8px}
 
-@media (max-width:760px){
-  .wrap{padding:24px 16px 60px}
-  .layout{display:block}
-  .content{padding-top:48px}
-  .topbar{display:flex; align-items:center; gap:13px; position:fixed; top:0; left:0; right:0;
-    z-index:55; height:54px; padding:0 16px; background:var(--bg); border-bottom:1px solid var(--line)}
-  .topbar .brand{margin:0; font-size:17px}
-  .sidebar{position:fixed; top:0; left:0; z-index:60; height:100vh; width:250px;
-    padding:22px 24px; background:var(--bg); overflow-y:auto;
-    box-shadow:7px 0 30px rgba(28,37,51,.17);
-    transform:translateX(-105%); transition:transform .26s ease}
-  .sidebar.open{transform:translateX(0)}
-  .bio-photo{float:none; display:block; width:160px; margin:0 auto 18px}
+  .hero .container{grid-template-columns:1fr; text-align:center; gap:22px; padding-top:44px; padding-bottom:150px}
+  .hero::after{left:50%; right:auto; transform:translateX(-50%); width:420px; height:150px}
+  .avatar{width:132px; height:132px; margin:0 auto}
+  .avatar.initials{font-size:42px}
+  .hero h1{font-size:36px}
+  .actions{justify-content:center}
+
+  .about-grid, .cards{grid-template-columns:1fr}
+  .about-grid{gap:28px}
+  .entry{grid-template-columns:1fr; gap:4px}
+  .page-head h1{font-size:31px}
 }
