@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publications — Mattia Alfero</title>
+<meta name="description" content="Publications by Mattia Alfero.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="topbar">
+    <button class="navtoggle" aria-label="Open menu" onclick="document.getElementById('side').classList.toggle('open')"><span></span><span></span><span></span></button>
+    <a class="brand" href="index.html"><span class="sq"></span>Mattia Alfero</a>
+  </header>
+
+  <div class="layout">
+
+    <aside class="sidebar" id="side" onmouseleave="this.classList.remove('open')">
+      <a class="brand" href="index.html"><span class="sq"></span>Mattia<br>Alfero</a>
+      <nav class="side">
+        <a href="index.html">Home</a>
+        <a href="publications.html" class="cur">Publications</a>
+        <a href="working-papers.html">Working Papers</a>
+        <a href="software.html">Software</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="bio.html">Bio</a>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <h2>Publications</h2>
+
+      <!-- Copy one <div class="paper"> block per paper. -->
+      <div class="paper">
+        <div class="t">Paper Title Goes Here</div>
+        <div class="outlet"><em>Journal of Econometrics</em>, 2026</div>
+        <div class="auth">with Coauthor One and Coauthor Two</div>
+        <div class="links">
+          <button onclick="this.closest('.paper').querySelector('.abstract').classList.toggle('open')">Abstract</button>
+          <a href="https://doi.org/">Journal</a>
+          <a href="files/paper1.pdf">PDF</a>
+          <a href="https://github.com/">Code</a>
+        </div>
+        <div class="abstract">
+          Abstract text goes here. One short paragraph summarising the question, the method and the main result.
+        </div>
+      </div>
+
+      <div class="paper">
+        <div class="t">Another Paper Title</div>
+        <div class="outlet"><em>Journal Name</em>, 2025</div>
+        <div class="auth">with Coauthor Three</div>
+        <div class="links">
+          <button onclick="this.closest('.paper').querySelector('.abstract').classList.toggle('open')">Abstract</button>
+          <a href="https://doi.org/">Journal</a>
+          <a href="files/paper2.pdf">PDF</a>
+        </div>
+        <div class="abstract">
+          Abstract text goes here.
+        </div>
+      </div>
+
+      <footer>© Mattia Alfero</footer>
+    </main>
+
+  </div>
+</div>
+</body>
+</html>

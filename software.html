@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Software — Mattia Alfero</title>
+<meta name="description" content="Software and code by Mattia Alfero.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="topbar">
+    <button class="navtoggle" aria-label="Open menu" onclick="document.getElementById('side').classList.toggle('open')"><span></span><span></span><span></span></button>
+    <a class="brand" href="index.html"><span class="sq"></span>Mattia Alfero</a>
+  </header>
+
+  <div class="layout">
+
+    <aside class="sidebar" id="side" onmouseleave="this.classList.remove('open')">
+      <a class="brand" href="index.html"><span class="sq"></span>Mattia<br>Alfero</a>
+      <nav class="side">
+        <a href="index.html">Home</a>
+        <a href="publications.html">Publications</a>
+        <a href="working-papers.html">Working Papers</a>
+        <a href="software.html" class="cur">Software</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="bio.html">Bio</a>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <h2>Software</h2>
+
+      <!-- Copy one <div class="paper"> block per package or repository. -->
+      <div class="paper">
+        <div class="t">package-name</div>
+        <div class="outlet"><em>Python</em> · <em>R</em> · <em>Julia</em></div>
+        <p class="lead">One or two sentences on what it does, e.g. fast Gibbs sampler for Bayesian VARs with stochastic volatility.</p>
+        <div class="links">
+          <a href="https://github.com/"><i class="fa-brands fa-github"></i> GitHub</a>
+          <a href="#">Documentation</a>
+        </div>
+      </div>
+
+      <div class="paper">
+        <div class="t">Replication package: Paper Title</div>
+        <div class="outlet"><em>MATLAB</em></div>
+        <p class="lead">Code and data to reproduce all tables and figures.</p>
+        <div class="links">
+          <a href="https://github.com/"><i class="fa-brands fa-github"></i> GitHub</a>
+        </div>
+      </div>
+
+      <footer>© Mattia Alfero</footer>
+    </main>
+
+  </div>
+</div>
+</body>
+</html>

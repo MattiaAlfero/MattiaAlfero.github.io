@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Working Papers — Mattia Alfero</title>
+<meta name="description" content="Working papers by Mattia Alfero.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="topbar">
+    <button class="navtoggle" aria-label="Open menu" onclick="document.getElementById('side').classList.toggle('open')"><span></span><span></span><span></span></button>
+    <a class="brand" href="index.html"><span class="sq"></span>Mattia Alfero</a>
+  </header>
+
+  <div class="layout">
+
+    <aside class="sidebar" id="side" onmouseleave="this.classList.remove('open')">
+      <a class="brand" href="index.html"><span class="sq"></span>Mattia<br>Alfero</a>
+      <nav class="side">
+        <a href="index.html">Home</a>
+        <a href="publications.html">Publications</a>
+        <a href="working-papers.html" class="cur">Working Papers</a>
+        <a href="software.html">Software</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="bio.html">Bio</a>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <h2>Working Papers</h2>
+
+      <!-- Copy one <div class="paper"> block per paper. The badge is optional. -->
+      <div class="paper">
+        <div class="t">Paper Title <span class="badge">Job Market Paper</span></div>
+        <div class="auth">Solo-authored</div>
+        <div class="links">
+          <button onclick="this.closest('.paper').querySelector('.abstract').classList.toggle('open')">Abstract</button>
+          <a href="files/jmp.pdf">PDF</a>
+          <a href="https://arxiv.org/">arXiv</a>
+          <a href="https://github.com/">Code</a>
+        </div>
+        <div class="abstract">
+          Abstract text goes here.
+        </div>
+      </div>
+
+      <div class="paper">
+        <div class="t">Second Working Paper Title</div>
+        <div class="auth">with Coauthor One</div>
+        <div class="links">
+          <button onclick="this.closest('.paper').querySelector('.abstract').classList.toggle('open')">Abstract</button>
+          <a href="files/wp2.pdf">PDF</a>
+        </div>
+        <div class="abstract">
+          Abstract text goes here.
+        </div>
+      </div>
+
+      <h2>Work in Progress</h2>
+
+      <div class="paper">
+        <div class="t">Project Title</div>
+        <div class="auth">with Coauthor Two</div>
+      </div>
+
+      <footer>© Mattia Alfero</footer>
+    </main>
+
+  </div>
+</div>
+</body>
+</html>
