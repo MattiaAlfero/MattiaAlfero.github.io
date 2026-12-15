@@ -156,7 +156,7 @@ main{flex:1 0 auto}
 .abstract.open, .talks.open{display:block}
 .talks ul{margin:0; padding:0; list-style:none}
 .talks li{padding:2px 0 2px 48px; text-indent:-48px}
-.talks .yr{display:inline-block; width:48px; font:500 13px/1 var(--mono); color:var(--blue)}
+.talks .yr{display:inline-block; width:48px; text-indent:0; font:500 13px/1 var(--mono); color:var(--blue)}
 .talks .by{color:var(--muted); font-size:13.5px}
 .talks .note{margin:8px 0 0; color:var(--muted); font-size:13px}
 .entry .keywords{margin:-4px 0 10px; color:var(--muted); font-size:13.5px}
